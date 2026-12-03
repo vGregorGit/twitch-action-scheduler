@@ -1,0 +1,16 @@
+test_http (test_http.HTTPTests.test_http) ... ok
+test_chat_declined (test_scheduler.Tests.test_chat_declined) ... ok
+test_dst (test_scheduler.Tests.test_dst) ... ok
+test_encryption (test_scheduler.Tests.test_encryption) ... ok
+test_exchange (test_scheduler.Tests.test_exchange) ... ok
+test_missed (test_scheduler.Tests.test_missed) ... ok
+test_once (test_scheduler.Tests.test_once) ... ok
+test_recover (test_scheduler.Tests.test_recover) ... ok
+test_refresh (test_scheduler.Tests.test_refresh) ... ok
+test_retry (test_scheduler.Tests.test_retry) ... ok
+test_uncertain (test_scheduler.Tests.test_uncertain) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.699s
+
+OK
